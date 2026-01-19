@@ -1,0 +1,7 @@
+- [x] Update AuthController.cs: Add user.Id claim to JWT token generation.
+- [x] Update TasksController.cs: Add logic to retrieve current user ID and role from JWT claims.
+- [x] Update TasksController.cs: Modify CreateTask to associate task with current user.
+- [x] Update TasksController.cs: Modify GetTasks to filter tasks based on user role (users see only their own, admins see all).
+- [x] Update TasksController.cs: Modify GetTask to ensure users can only access their own tasks.
+- [x] Update TasksController.cs: Add ownership checks for UpdateTask and DeleteTask (admins can modify any, users none as per requirements).
+- [x] Test the implementation to ensure authentication and authorization work correctly.
